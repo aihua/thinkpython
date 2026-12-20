@@ -1,27 +1,22 @@
 ---
 myst:
   html_meta:
-    description: "Think Python quizzes for Canvas, Moodle and Brightspace: a multiple-choice quiz for each chapter and a summative quiz, with feedback on every answer."
-og:description: "Think Python quizzes for Canvas, Moodle and Brightspace: a multiple-choice quiz for each chapter and a summative quiz, with feedback on every answer."
+    description: "适用于 Canvas、Moodle 和 Brightspace 的 Think Python 测验：每章一个选择题测验和一个总结性测验，每个答案都附有反馈。"
+og:description: "适用于 Canvas、Moodle 和 Brightspace 的 Think Python 测验：每章一个选择题测验和一个总结性测验，每个答案都附有反馈。"
 ---
 
-# Quizzes for Instructors
+# 教师用测验
 
-If you are teaching with this book, you can import its quizzes into your learning
-management system: a formative quiz for each of Chapters 1 to 18, and a summative quiz
-for the whole book. Every question is multiple choice, and every answer comes with
-feedback that explains why it is right or wrong.
+如果你正在用这本书教学，可以把它的测验导入你的学习管理系统：第 1 章到第 18 章每章都有一个形成性测验，还有
+一个覆盖全书的总结性测验。每道题都是选择题，每个答案都附有反馈，解释它为什么正确或错误。
 
-The files are in the [`quizzes` folder](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes)
-of the book's repository, which also has instructions for importing them.
+这些文件位于本书仓库的 [`quizzes` 文件夹](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes)中，
+仓库里也有导入说明。
 
-* **Canvas:** [QTI 1.2 zips](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/canvas), one per quiz.
-* **Moodle:** [Moodle XML](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/moodle), one per quiz or all in one file.
-* **Brightspace (D2L):** a [Question Library CSV](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/brightspace), or the Canvas QTI zips.
+* **Canvas：** [QTI 1.2 压缩包](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/canvas)，每个测验一个。
+* **Moodle：** [Moodle XML](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/moodle)，每个测验一个文件，或全部放在一个文件里。
+* **Brightspace (D2L)：** 一个[题库 CSV](https://github.com/AllenDowney/ThinkPython/tree/v3/quizzes/brightspace)，或者使用 Canvas 的 QTI 压缩包。
 
-The Canvas files have been tested. The Moodle and Brightspace files follow those
-systems' documented formats but have not yet been tried on a real installation; if you
-use them, please [let me know how it goes](https://github.com/AllenDowney/ThinkPython/issues).
+Canvas 的文件已经过测试。Moodle 和 Brightspace 的文件遵循这些系统文档化的格式，但尚未在真实环境中试用过；如果你使用它们，请[告诉我使用效果](https://github.com/AllenDowney/ThinkPython/issues)。
 
-The quizzes are licensed, like the book, under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+这些测验和本书一样，采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可。

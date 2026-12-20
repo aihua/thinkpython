@@ -1,124 +1,124 @@
 ---
 myst:
   html_meta:
-    description: "Think Python, 3rd edition, free online: an introduction to Python for beginners, as Jupyter notebooks you can run on Colab with nothing to install."
-og:description: "Think Python, 3rd edition, free online: an introduction to Python for beginners, as Jupyter notebooks you can run on Colab with nothing to install."
+    description: "Think Python 第 3 版，免费在线：面向初学者的 Python 入门书，以 Jupyter notebook 形式呈现，你可以在 Colab 上运行，无需安装任何东西。"
+og:description: "Think Python 第 3 版，免费在线：面向初学者的 Python 入门书，以 Jupyter notebook 形式呈现，你可以在 Colab 上运行，无需安装任何东西。"
 ---
 
-# Think Python, 3rd edition
+# Think Python 第 3 版
 
-*Think Python* is an introduction to Python for people who have never programmed before -- or for people who have tried and had a hard time.
-You can order print and ebook versions of the third edition from
-[Bookshop.org](https://bookshop.org/a/98697/9781098155438) and
-[Amazon](https://www.amazon.com/_/dp/1098155432?smid=ATVPDKIKX0DER&_encoding=UTF8&tag=greenteapre01-20&linkCode=ur2&linkId=e2a529f94920295d27ec8a06e757dc7c&camp=1789&creative=9325).
+*Think Python* 是一本面向从未编程过的人的 Python 入门书——也适合那些尝试过但学得很吃力的人。
+你可以从 [Bookshop.org](https://bookshop.org/a/98697/9781098155438) 和
+[Amazon](https://www.amazon.com/_/dp/1098155432?smid=ATVPDKIKX0DER&_encoding=UTF8&tag=greenteapre01-20&linkCode=ur2&linkId=e2a529f94920295d27ec8a06e757dc7c&camp=1789&creative=9325)
+订购第三版的纸质版和电子书。
 
 <img width="250" src="https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/think_python_3e.jpg" style="float: right; margin-left: 10px;">
 
- [Here is the landing page for the book at Green Tea Press](https://greenteapress.com/wp/think-python-3rd-edition/).
+ [这本书在 Green Tea Press 上的主页在这里](https://greenteapress.com/wp/think-python-3rd-edition/)。
 
-For the third edition, the biggest changes are:
+第三版最大的变化是：
 
-* The book is now entirely in Jupyter notebooks, so you can read the text, run the code, and work on the exercises -- all in one place. Using the links below, you can run the notebooks on Colab, so you don't have to install anything to get started.
+* 本书现在完全以 Jupyter notebook 形式呈现，你可以在一个地方阅读正文、运行代码并完成练习。使用下面的链接，你可以在 Colab 上运行这些 notebook，无需安装任何东西即可开始。
 
-* The text is substantially revised and a few chapters have been reordered. There are more exercises now, and I think a lot of them are better.
+* 正文经过大幅修订，部分章节的顺序也作了调整。现在的练习更多了，而且我认为其中很多都更好。
 
-* At the end of every chapter, there are suggestions for using tools like ChatGPT and Colab AI to learn more and to get help with the exercises.
-
-
-
-## The notebooks
-
-**Chapter 1: Programming as a way of thinking**
-
-* [Click here to run Chapter 1 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap01.ipynb)
+* 每章末尾都给出了建议，介绍如何使用 ChatGPT 和 Colab AI 等工具来深入学习，并在练习方面获得帮助。
 
 
-**Chapter 2: Variables and Statements**
 
-* [Click here to run Chapter 2 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap02.ipynb)
+## Notebook
 
+**第 1 章：作为一种思维方式的编程**
 
-**Chapter 3: Functions**
-
-* [Click here to run Chapter 3 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap03.ipynb)
+* [点击此处在 Colab 上运行第 1 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap01.ipynb)
 
 
-**Chapter 4: Functions and Interfaces**
+**第 2 章：变量与语句**
 
-* [Click here to run Chapter 4 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap04.ipynb)
-
-
-**Chapter 5: Conditionals and Recursion**
-
-* [Click here to run Chapter 5 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap05.ipynb)
-
-**Chapter 6: Return Values**
-
-* [Click here to run Chapter 6 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap06.ipynb)
-
-**Chapter 7: Iteration and Search**
-
-* [Click here to run Chapter 7 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap07.ipynb)
-
-**Chapter 8: Strings and Regular Expressions**
-
-* [Click here to run Chapter 8 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap08.ipynb)
-
-**Chapter 9: Lists**
-
-* [Click here to run Chapter 9 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap09.ipynb)
-
-**Chapter 10: Dictionaries**
-
-* [Click here to run Chapter 10 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap10.ipynb)
-
-**Chapter 11: Tuples**
-
-* [Click here to run Chapter 11 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap11.ipynb)
-
-**Chapter 12: Text Analysis and Generation**
-
-* [Click here to run Chapter 12 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap12.ipynb)
-
-**Chapter 13: Files and Databases**
-
-* [Click here to run Chapter 13 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap13.ipynb)
-
-**Chapter 14: Classes and Functions**
-
-* [Click here to run Chapter 14 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap14.ipynb)
-
-**Chapter 15: Classes and Methods**
-
-* [Click here to run Chapter 15 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap15.ipynb)
-
-**Chapter 16: Classes and Objects**
-
-* [Click here to run Chapter 16 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap16.ipynb)
-
-**Chapter 17: Inheritance**
-
-* [Click here to run Chapter 17 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap17.ipynb)
-
-**Chapter 18: Python Extras**
-
-* [Click here to run Chapter 18 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap18.ipynb)
-
-**Chapter 19: Final Thoughts**
-
-* [Click here to run Chapter 19 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap19.ipynb)
+* [点击此处在 Colab 上运行第 2 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap02.ipynb)
 
 
-## Resources for teachers
+**第 3 章：函数**
 
-If you are teaching with this book, here are some resources you might find useful.
+* [点击此处在 Colab 上运行第 3 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap03.ipynb)
 
-* You can download notebooks with solutions from [this GitHub repository](https://github.com/AllenDowney/ThinkPythonSolutions/tree/v3/soln).
 
-* Quizzes for each chapter, and a summative quiz for the whole book, are available on request.
+**第 4 章：函数与接口**
 
-* *Teaching and Learning with Jupyter* is an online book with suggestions for using Jupyter effectively in the classroom. You can [read the book here](https://jupyter4edu.github.io/jupyter-edu-book).
+* [点击此处在 Colab 上运行第 4 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap04.ipynb)
 
-* One of the best ways to use notebooks in the classroom is live coding, where an instructor writes code and students follow along in their own notebooks. To learn about live coding -- and a lot of other great advice about teaching programming -- I recommend the teacher training provided by The Carpentries, [which you can read here](https://carpentries.github.io/instructor-training).
 
-* For each chapter, I've created a "blank" notebook with the original text, but most of the code removed. These notebooks are useful for doing follow-along exercises where learners fill in the blanks. [Links to the blank notebooks are here](https://allendowney.github.io/ThinkPython/blank.html).
+**第 5 章：条件语句与递归**
+
+* [点击此处在 Colab 上运行第 5 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap05.ipynb)
+
+**第 6 章：返回值**
+
+* [点击此处在 Colab 上运行第 6 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap06.ipynb)
+
+**第 7 章：迭代与查找**
+
+* [点击此处在 Colab 上运行第 7 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap07.ipynb)
+
+**第 8 章：字符串与正则表达式**
+
+* [点击此处在 Colab 上运行第 8 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap08.ipynb)
+
+**第 9 章：列表**
+
+* [点击此处在 Colab 上运行第 9 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap09.ipynb)
+
+**第 10 章：字典**
+
+* [点击此处在 Colab 上运行第 10 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap10.ipynb)
+
+**第 11 章：元组**
+
+* [点击此处在 Colab 上运行第 11 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap11.ipynb)
+
+**第 12 章：文本分析与生成**
+
+* [点击此处在 Colab 上运行第 12 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap12.ipynb)
+
+**第 13 章：文件与数据库**
+
+* [点击此处在 Colab 上运行第 13 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap13.ipynb)
+
+**第 14 章：类与函数**
+
+* [点击此处在 Colab 上运行第 14 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap14.ipynb)
+
+**第 15 章：类与方法**
+
+* [点击此处在 Colab 上运行第 15 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap15.ipynb)
+
+**第 16 章：类与对象**
+
+* [点击此处在 Colab 上运行第 16 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap16.ipynb)
+
+**第 17 章：继承**
+
+* [点击此处在 Colab 上运行第 17 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap17.ipynb)
+
+**第 18 章：Python 附加内容**
+
+* [点击此处在 Colab 上运行第 18 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap18.ipynb)
+
+**第 19 章：最后的思考**
+
+* [点击此处在 Colab 上运行第 19 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap19.ipynb)
+
+
+## 教师资源
+
+如果你正在用这本书教学，以下资源可能会对你有所帮助。
+
+* 你可以从[这个 GitHub 仓库](https://github.com/AllenDowney/ThinkPythonSolutions/tree/v3/soln)下载带有参考答案的 notebook。
+
+* 每章的测验以及覆盖全书的总结性测验可按需获取。
+
+* *Teaching and Learning with Jupyter* 是一本在线书，提供了在课堂上有效使用 Jupyter 的建议。你可以[在这里阅读这本书](https://jupyter4edu.github.io/jupyter-edu-book)。
+
+* 在课堂上使用 notebook 的最佳方式之一是现场编码（live coding），即教师编写代码，学生在自己的 notebook 中跟着操作。如果你想了解现场编码——以及许多关于教授编程的绝佳建议——我推荐 The Carpentries 提供的教师培训，[你可以在这里阅读](https://carpentries.github.io/instructor-training)。
+
+* 我为每一章都创建了一个“空白”notebook，保留原文但删除了大部分代码。这些 notebook 适合做跟练练习，学习者需要把空白处填上。[空白 notebook 的链接在这里](https://allendowney.github.io/ThinkPython/blank.html)。

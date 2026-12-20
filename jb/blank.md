@@ -1,91 +1,91 @@
 ---
 myst:
   html_meta:
-    description: "Blank versions of the Think Python notebooks, with most of the code removed, for follow-along exercises where learners fill in the blanks."
-og:description: "Blank versions of the Think Python notebooks, with most of the code removed, for follow-along exercises where learners fill in the blanks."
+    description: "Think Python notebook 的空白版本，删除了大部分代码，适用于学习者填空的跟练练习。"
+og:description: "Think Python notebook 的空白版本，删除了大部分代码，适用于学习者填空的跟练练习。"
 ---
 
-# Blank Notebooks
+# 空白 Notebook
 
-For each chapter, I've created a "blank" notebook with the original text, but most of the code removed.
-These notebooks are useful for doing follow-along exercises where learners fill in the blanks.
+我为每一章都创建了一个“空白”notebook，保留原文但删除了大部分代码。
+这些 notebook 适合做跟练练习，学习者需要把空白处填上。
 
-**Chapter 1: Programming as a way of thinking**
+**第 1 章：作为一种思维方式的编程**
 
-* [Click here to run Chapter 1 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap01.ipynb)
-
-
-**Chapter 2: Variables and Statements**
-
-* [Click here to run Chapter 2 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap02.ipynb)
+* [点击此处在 Colab 上运行第 1 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap01.ipynb)
 
 
-**Chapter 3: Functions**
+**第 2 章：变量与语句**
 
-* [Click here to run Chapter 3 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap03.ipynb)
-
-
-**Chapter 4: Functions and Interfaces**
-
-* [Click here to run Chapter 4 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap04.ipynb)
+* [点击此处在 Colab 上运行第 2 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap02.ipynb)
 
 
-**Chapter 5: Conditionals and Recursion**
+**第 3 章：函数**
 
-* [Click here to run Chapter 5 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap05.ipynb)
+* [点击此处在 Colab 上运行第 3 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap03.ipynb)
 
-**Chapter 6: Return Values**
 
-* [Click here to run Chapter 6 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap06.ipynb)
+**第 4 章：函数与接口**
 
-**Chapter 7: Iteration and Search**
+* [点击此处在 Colab 上运行第 4 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap04.ipynb)
 
-* [Click here to run Chapter 7 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap07.ipynb)
 
-**Chapter 8: Strings and Regular Expressions**
+**第 5 章：条件语句与递归**
 
-* [Click here to run Chapter 8 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap08.ipynb)
+* [点击此处在 Colab 上运行第 5 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap05.ipynb)
 
-**Chapter 9: Lists**
+**第 6 章：返回值**
 
-* [Click here to run Chapter 9 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap09.ipynb)
+* [点击此处在 Colab 上运行第 6 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap06.ipynb)
 
-**Chapter 10: Dictionaries**
+**第 7 章：迭代与查找**
 
-* [Click here to run Chapter 10 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap10.ipynb)
+* [点击此处在 Colab 上运行第 7 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap07.ipynb)
 
-**Chapter 11: Tuples**
+**第 8 章：字符串与正则表达式**
 
-* [Click here to run Chapter 11 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap11.ipynb)
+* [点击此处在 Colab 上运行第 8 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap08.ipynb)
 
-**Chapter 12: Text Analysis and Generation**
+**第 9 章：列表**
 
-* [Click here to run Chapter 12 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap12.ipynb)
+* [点击此处在 Colab 上运行第 9 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap09.ipynb)
 
-**Chapter 13: Files and Databases**
+**第 10 章：字典**
 
-* [Click here to run Chapter 13 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap13.ipynb)
+* [点击此处在 Colab 上运行第 10 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap10.ipynb)
 
-**Chapter 14: Classes and Functions**
+**第 11 章：元组**
 
-* [Click here to run Chapter 14 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap14.ipynb)
+* [点击此处在 Colab 上运行第 11 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap11.ipynb)
 
-**Chapter 15: Classes and Methods**
+**第 12 章：文本分析与生成**
 
-* [Click here to run Chapter 15 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap15.ipynb)
+* [点击此处在 Colab 上运行第 12 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap12.ipynb)
 
-**Chapter 16: Classes and Objects**
+**第 13 章：文件与数据库**
 
-* [Click here to run Chapter 16 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap16.ipynb)
+* [点击此处在 Colab 上运行第 13 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap13.ipynb)
 
-**Chapter 17: Inheritance**
+**第 14 章：类与函数**
 
-* [Click here to run Chapter 17 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap17.ipynb)
+* [点击此处在 Colab 上运行第 14 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap14.ipynb)
 
-**Chapter 18: Python Extras**
+**第 15 章：类与方法**
 
-* [Click here to run Chapter 18 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap18.ipynb)
+* [点击此处在 Colab 上运行第 15 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap15.ipynb)
 
-**Chapter 19: Final Thoughts**
+**第 16 章：类与对象**
 
-* [Click here to run Chapter 19 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap19.ipynb)
+* [点击此处在 Colab 上运行第 16 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap16.ipynb)
+
+**第 17 章：继承**
+
+* [点击此处在 Colab 上运行第 17 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap17.ipynb)
+
+**第 18 章：Python 附加内容**
+
+* [点击此处在 Colab 上运行第 18 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap18.ipynb)
+
+**第 19 章：最后的思考**
+
+* [点击此处在 Colab 上运行第 19 章](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap19.ipynb)

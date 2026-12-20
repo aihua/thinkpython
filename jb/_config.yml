@@ -1,5 +1,5 @@
 # Book settings
-title: Think Python
+title: Think Python（第 3 版中文版）
 author: Allen B. Downey
 
 latex:
@@ -77,3 +77,11 @@ sphinx:
       tex2jax:
         inlineMath: [["$","$"], ["\\(", "\\)"]]
     myst_update_mathjax: false
+    latex_engine: xelatex
+    latex_elements:
+      preamble: |
+        \usepackage{xeCJK}
+        \setCJKmainfont{Noto Serif CJK SC}
+        \setCJKsansfont{Noto Sans CJK SC}
+        \setCJKmonofont{Noto Sans Mono CJK SC}
+        \XeCJKsetup{AutoFakeBold=true}
