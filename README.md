@@ -1,4 +1,4 @@
-# Think Python, 3rd edition
+# Think Python, 3rd edition -- 中文译本
 
 Jupyter notebooks and other material for the 3rd edition of *Think Python: How to Think Like a Computer Scientist*
 
